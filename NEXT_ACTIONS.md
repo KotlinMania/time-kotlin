@@ -5,9 +5,9 @@ Based on AST analysis, here are the concrete next steps.
 ## Summary
 
 - **Files Present:** 73/90 (81.1%)
-- **Function parity:** 808/1026 matched (target 1444) — 78.8%
-- **Class/type parity:** 77/155 matched (target 219) — 49.7%
-- **Combined symbol parity:** 885/1181 matched (target 1663) — 74.9%
+- **Function parity:** 806/1026 matched (target 1434) — 78.6%
+- **Class/type parity:** 77/155 matched (target 218) — 49.7%
+- **Combined symbol parity:** 883/1181 matched (target 1652) — 74.8%
 - **Average inline-code cosine:** 0.18 (function body across 73 matched files)
 - **Average documentation cosine:** 0.65 (doc text across 73 matched files)
 - **Cheat-zeroed Files:** 5
@@ -40,7 +40,7 @@ Every matched file is listed below with function and type symbol parity.
 
 ### 1. offset_date_time
 
-- **Target:** `time.OffsetDateTime`
+- **Target:** `OffsetDateTime`
 - **Similarity:** 0.12
 - **Dependents:** 11
 - **Priority Score:** 11279009.0
@@ -84,7 +84,7 @@ Every matched file is listed below with function and type symbol parity.
 
 ### 5. duration
 
-- **Target:** `time.Duration`
+- **Target:** `Duration`
 - **Similarity:** 0.10
 - **Dependents:** 5
 - **Priority Score:** 5379609.0
@@ -110,7 +110,7 @@ Every matched file is listed below with function and type symbol parity.
 - **Similarity:** 0.09
 - **Dependents:** 4
 - **Priority Score:** 4022909.2
-- **Functions:** 27/27 matched (target 55)
+- **Functions:** 27/27 matched (target 48)
 - **Missing functions:** _none_
 - **Types:** 0/2 matched (target 15)
 - **Missing types:** `Visitor`, `Value`
@@ -128,7 +128,7 @@ Every matched file is listed below with function and type symbol parity.
 
 ### 9. date
 
-- **Target:** `time.Date`
+- **Target:** `Date`
 - **Similarity:** 0.22
 - **Dependents:** 3
 - **Priority Score:** 3207007.8
@@ -139,7 +139,7 @@ Every matched file is listed below with function and type symbol parity.
 
 ### 10. utc_date_time
 
-- **Target:** `time.UtcDateTime`
+- **Target:** `UtcDateTime`
 - **Similarity:** 0.28
 - **Dependents:** 3
 - **Priority Score:** 3177807.2
@@ -172,7 +172,7 @@ Every matched file is listed below with function and type symbol parity.
 
 ### 13. time
 
-- **Target:** `time.Time`
+- **Target:** `Time`
 - **Similarity:** 0.06
 - **Dependents:** 2
 - **Priority Score:** 2286409.2
@@ -183,7 +183,7 @@ Every matched file is listed below with function and type symbol parity.
 
 ### 14. instant
 
-- **Target:** `time.Instant`
+- **Target:** `Instant`
 - **Similarity:** 0.14
 - **Dependents:** 2
 - **Priority Score:** 2133008.5
@@ -194,7 +194,7 @@ Every matched file is listed below with function and type symbol parity.
 
 ### 15. month
 
-- **Target:** `time.Month`
+- **Target:** `Month`
 - **Similarity:** 0.33
 - **Dependents:** 2
 - **Priority Score:** 2061706.6
@@ -260,7 +260,7 @@ Every matched file is listed below with function and type symbol parity.
 
 ### 21. primitive_date_time
 
-- **Target:** `time.PrimitiveDateTime`
+- **Target:** `PrimitiveDateTime`
 - **Similarity:** 0.21
 - **Dependents:** 1
 - **Priority Score:** 1207407.9
@@ -282,7 +282,7 @@ Every matched file is listed below with function and type symbol parity.
 
 ### 23. utc_offset
 
-- **Target:** `time.UtcOffset`
+- **Target:** `UtcOffset`
 - **Similarity:** 0.13
 - **Dependents:** 1
 - **Priority Score:** 1104008.6
@@ -304,7 +304,7 @@ Every matched file is listed below with function and type symbol parity.
 
 ### 25. weekday
 
-- **Target:** `time.Weekday`
+- **Target:** `Weekday`
 - **Similarity:** 0.34
 - **Dependents:** 1
 - **Priority Score:** 1051606.6
@@ -357,29 +357,7 @@ Every matched file is listed below with function and type symbol parity.
 - **Types:** 1/2 matched (target 1)
 - **Missing types:** `Error`
 
-### 30. error.parse_from_description
-
-- **Target:** `error.ParseFromDescription`
-- **Similarity:** 0.15
-- **Dependents:** 1
-- **Priority Score:** 1010508.4
-- **Functions:** 3/3 matched (target 11)
-- **Missing functions:** _none_
-- **Types:** 1/2 matched (target 4)
-- **Missing types:** `Error`
-
-### 31. error.indeterminate_offset
-
-- **Target:** `error.IndeterminateOffset`
-- **Similarity:** 0.16
-- **Dependents:** 1
-- **Priority Score:** 1010508.4
-- **Functions:** 3/3 matched (target 6)
-- **Missing functions:** _none_
-- **Types:** 1/2 matched (target 1)
-- **Missing types:** `Error`
-
-### 32. error.invalid_variant
+### 30. error.invalid_variant
 
 - **Target:** `error.InvalidVariant`
 - **Similarity:** 0.16
@@ -390,9 +368,31 @@ Every matched file is listed below with function and type symbol parity.
 - **Types:** 1/2 matched (target 1)
 - **Missing types:** `Error`
 
-### 33. error.conversion_range
+### 31. error.conversion_range
 
 - **Target:** `error.ConversionRange`
+- **Similarity:** 0.16
+- **Dependents:** 1
+- **Priority Score:** 1010508.4
+- **Functions:** 3/3 matched (target 6)
+- **Missing functions:** _none_
+- **Types:** 1/2 matched (target 1)
+- **Missing types:** `Error`
+
+### 32. error.parse_from_description
+
+- **Target:** `error.ParseFromDescription`
+- **Similarity:** 0.15
+- **Dependents:** 1
+- **Priority Score:** 1010508.4
+- **Functions:** 3/3 matched (target 11)
+- **Missing functions:** _none_
+- **Types:** 1/2 matched (target 4)
+- **Missing types:** `Error`
+
+### 33. error.indeterminate_offset
+
+- **Target:** `error.IndeterminateOffset`
 - **Similarity:** 0.16
 - **Dependents:** 1
 - **Priority Score:** 1010508.4
@@ -412,9 +412,9 @@ Every matched file is listed below with function and type symbol parity.
 - **Types:** 26/26 matched
 - **Missing types:** _none_
 
-### 35. serde.rfc3339
+### 35. serde.rfc2822
 
-- **Target:** `serde.Rfc3339`
+- **Target:** `serde.Rfc2822`
 - **Similarity:** 0.21
 - **Dependents:** 1
 - **Priority Score:** 1000407.9
@@ -423,9 +423,9 @@ Every matched file is listed below with function and type symbol parity.
 - **Types:** 0/0 matched (target 2)
 - **Missing types:** _none_
 
-### 36. serde.rfc2822
+### 36. serde.rfc3339
 
-- **Target:** `serde.Rfc2822`
+- **Target:** `serde.Rfc3339`
 - **Similarity:** 0.21
 - **Dependents:** 1
 - **Priority Score:** 1000407.9
@@ -459,15 +459,27 @@ Every matched file is listed below with function and type symbol parity.
 ### 39. parse.ast
 
 - **Target:** `parse.Ast`
-- **Similarity:** 0.09
+- **Similarity:** 0.17
 - **Dependents:** 0
-- **Priority Score:** 30709.1
+- **Priority Score:** 30708.3
 - **Functions:** 3/4 matched
 - **Missing functions:** `parse`
 - **Types:** 1/3 matched (target 8)
 - **Missing types:** `Item`, `Modifier`
 
-### 40. ext.instant
+### 40. iso8601.adt_hack
+
+- **Target:** `iso8601.AdtHack`
+- **Similarity:** 0.18
+- **Dependents:** 0
+- **Priority Score:** 30608.2
+- **Functions:** 2/4 matched (target 8)
+- **Missing functions:** `encoding_roundtrip`, `decode_fail`
+- **Types:** 1/2 matched (target 1)
+- **Missing types:** `DoNotRelyOnWhatThisIs`
+- **Tests:** 0/2 matched
+
+### 41. ext.instant
 
 - **Target:** `ext.InstantExt`
 - **Similarity:** 0.16
@@ -478,7 +490,7 @@ Every matched file is listed below with function and type symbol parity.
 - **Types:** 0/2 matched (target 0)
 - **Missing types:** `Sealed`, `InstantExt`
 
-### 41. parse.lexer
+### 42. parse.lexer
 
 - **Target:** `parse.Lexer`
 - **Similarity:** 0.02
@@ -489,7 +501,7 @@ Every matched file is listed below with function and type symbol parity.
 - **Types:** 4/5 matched (target 7)
 - **Missing types:** `Item`
 
-### 42. well_known.iso8601
+### 43. well_known.iso8601
 
 - **Target:** `wellknown.Iso8601`
 - **Similarity:** 0.19
@@ -499,17 +511,6 @@ Every matched file is listed below with function and type symbol parity.
 - **Missing functions:** `fmt`
 - **Types:** 6/6 matched (target 9)
 - **Missing types:** _none_
-
-### 43. interop.offsetdatetime_systemtime
-
-- **Target:** `interop.OffsetDateTimeSystemTime`
-- **Similarity:** 0.28
-- **Dependents:** 0
-- **Priority Score:** 10907.2
-- **Functions:** 8/8 matched (target 13)
-- **Missing functions:** _none_
-- **Types:** 0/1 matched
-- **Missing types:** `Output`
 
 ### 44. interop.utcdatetime_systemtime
 
@@ -522,7 +523,18 @@ Every matched file is listed below with function and type symbol parity.
 - **Types:** 0/1 matched
 - **Missing types:** `Output`
 
-### 45. interop.offsetdatetime_utcdatetime
+### 45. interop.offsetdatetime_systemtime
+
+- **Target:** `interop.OffsetDateTimeSystemTime`
+- **Similarity:** 0.28
+- **Dependents:** 0
+- **Priority Score:** 10907.2
+- **Functions:** 8/8 matched (target 13)
+- **Missing functions:** _none_
+- **Types:** 0/1 matched
+- **Missing types:** `Output`
+
+### 46. interop.offsetdatetime_utcdatetime
 
 - **Target:** `interop.OffsetDateTimeUtcDateTime`
 - **Similarity:** 0.30
@@ -532,18 +544,6 @@ Every matched file is listed below with function and type symbol parity.
 - **Missing functions:** _none_
 - **Types:** 0/1 matched
 - **Missing types:** `Output`
-
-### 46. iso8601.adt_hack
-
-- **Target:** `iso8601.AdtHack`
-- **Similarity:** 0.33
-- **Dependents:** 0
-- **Priority Score:** 10606.7
-- **Functions:** 4/4 matched (target 11)
-- **Missing functions:** _none_
-- **Types:** 1/2 matched
-- **Missing types:** `DoNotRelyOnWhatThisIs`
-- **Tests:** 2/2 matched
 
 ### 47. parsing.iso8601
 
@@ -558,7 +558,7 @@ Every matched file is listed below with function and type symbol parity.
 
 ### 48. local_offset_at.unix
 
-- **Target:** `commonMain.kotlin.io.github.kotlinmania.time.sys.localoffsetat.unix.Unix`
+- **Target:** `sys.localoffsetat.unix.Unix`
 - **Similarity:** 0.27
 - **Dependents:** 0
 - **Priority Score:** 10407.3
@@ -602,7 +602,7 @@ Every matched file is listed below with function and type symbol parity.
 
 ### 52. rand08
 
-- **Target:** `time.Rand08`
+- **Target:** `Rand08`
 - **Similarity:** 0.32
 - **Dependents:** 0
 - **Priority Score:** 906.8
@@ -613,7 +613,7 @@ Every matched file is listed below with function and type symbol parity.
 
 ### 53. rand09
 
-- **Target:** `time.Rand09`
+- **Target:** `Rand09`
 - **Similarity:** 0.33
 - **Dependents:** 0
 - **Priority Score:** 906.7
@@ -624,7 +624,7 @@ Every matched file is listed below with function and type symbol parity.
 
 ### 54. util
 
-- **Target:** `time.Util`
+- **Target:** `Util`
 - **Similarity:** 0.40
 - **Dependents:** 0
 - **Priority Score:** 806.0
@@ -701,7 +701,7 @@ Every matched file is listed below with function and type symbol parity.
 
 ### 61. hint
 
-- **Target:** `time.Hint`
+- **Target:** `Hint`
 - **Similarity:** 0.18
 - **Dependents:** 0
 - **Priority Score:** 308.2
@@ -778,7 +778,7 @@ Every matched file is listed below with function and type symbol parity.
 
 ### 68. local_offset_at.imp
 
-- **Target:** `commonMain.kotlin.io.github.kotlinmania.time.sys.localoffsetat.imp.Imp`
+- **Target:** `sys.localoffsetat.imp.Imp`
 - **Similarity:** 0.13
 - **Dependents:** 0
 - **Priority Score:** 108.7
@@ -820,18 +820,7 @@ Every matched file is listed below with function and type symbol parity.
 - **Types:** 1/1 matched
 - **Missing types:** _none_
 
-### 72. internal_macros
-
-- **Target:** `time.InternalMacros [ZERO]`
-- **Similarity:** 0.00
-- **Dependents:** 0
-- **Priority Score:** 10.0
-- **Functions:** 0/0 matched (target 7)
-- **Missing functions:** _none_
-- **Types:** 0/0 matched (target 1)
-- **Missing types:** _none_
-
-### 73. macros
+### 72. macros
 
 - **Target:** `macros.Macros [ZERO]`
 - **Similarity:** 0.00
@@ -840,6 +829,17 @@ Every matched file is listed below with function and type symbol parity.
 - **Functions:** 0/0 matched (target 21)
 - **Missing functions:** _none_
 - **Types:** 0/0 matched
+- **Missing types:** _none_
+
+### 73. internal_macros
+
+- **Target:** `InternalMacros [ZERO]`
+- **Similarity:** 0.00
+- **Dependents:** 0
+- **Priority Score:** 10.0
+- **Functions:** 0/0 matched (target 7)
+- **Missing functions:** _none_
+- **Types:** 0/0 matched (target 1)
 - **Missing types:** _none_
 
 ## Success Criteria
