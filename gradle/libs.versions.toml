@@ -1,10 +1,10 @@
 [versions]
 kotlin = "2.4.21"
 coroutines = "1.11.0"
-serialization = "1.11.0"
+serialization = "1.13.0"
 datetime = "0.8.0"
 collectionsImmutable = "0.5.2"
-androidKmp = "9.4.1"
+androidKmp = "9.5.3"
 detekt = "2.0.0-alpha.6"
 ktlint = "14.2.0"
 ktlintEngine = "1.8.0"
@@ -16,6 +16,7 @@ libc = "0.1.11"
 rand = "0.2.0"
 
 androidxTestRunner = "1.7.0"
+rustLang = "0.3.2"
 
 [plugins]
 android-kotlin-multiplatform-library = { id = "com.android.kotlin.multiplatform.library", version.ref = "androidKmp" }
@@ -41,6 +42,7 @@ libc-kotlin = { module = "io.github.kotlinmania:libc-kotlin", version.ref = "lib
 rand-kotlin = { module = "io.github.kotlinmania:rand-kotlin", version.ref = "rand" }
 
 androidx-test-runner = { module = "androidx.test:runner", version.ref = "androidxTestRunner" }
+rust-lang-kotlin = { module = "io.github.kotlinmania:rust-lang-kotlin", version.ref = "rustLang" }
 
 [bundles]
 time-kotlin-commonMain = [
@@ -53,4 +55,7 @@ time-kotlin-commonMain = [
 time-kotlin-commonTest = [
   "serde-test-kotlin",
   "serde-json-kotlin",
+]
+rust-lang-commonMain = [
+  "rust-lang-kotlin",
 ]
